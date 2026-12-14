@@ -1,1 +1,174 @@
-{}
+{
+"aim": {
+"from": "https://archiveofindianmusic.org/assets/favicon.jpg",
+"src": "assets/logos/aim.jpg"
+},
+"beethovenhaus": {
+"from": "https://www.beethoven.de/static/images/apple/beethoven-180.png",
+"src": "assets/logos/beethovenhaus.png"
+},
+"berklee": {
+"from": "https://www.berklee.edu/favicon.svg",
+"src": "assets/logos/berklee.svg"
+},
+"ccom": {
+"from": "https://www.ccom.edu.cn/images/favicon.png",
+"src": "assets/logos/ccom.png"
+},
+"cnsmdp": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LogoCNSMDP.svg/330px-LogoCNSMDP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/cnsmdp.png"
+},
+"countrymusic": {
+"from": "https://countrymusichalloffame.org/images/favicon.ico",
+"src": "assets/logos/countrymusic.ico"
+},
+"curtis": {
+"from": "https://www.curtis.edu/wp-content/uploads/2024/10/cropped-favicon-180x180.png",
+"src": "assets/logos/curtis.png"
+},
+"dcma": {
+"from": "https://zanzibarmusic.org/favicon.jpg",
+"src": "assets/logos/dcma.jpg"
+},
+"folkways": {
+"from": "https://icons.duckduckgo.com/ip3/folkways.si.edu.ico",
+"src": "assets/logos/folkways.png"
+},
+"geidai": {
+"from": "https://www.geidai.ac.jp/wp-content/uploads/2011/12/favicon.ico",
+"src": "assets/logos/geidai.ico"
+},
+"gugak": {
+"from": "https://icons.duckduckgo.com/ip3/www.gugak.go.kr.ico",
+"src": "assets/logos/gugak.ico"
+},
+"hamamatsu": {
+"from": "https://www.gakkihaku.jp/apple-touch-icon.png",
+"src": "assets/logos/hamamatsu.png"
+},
+"hausdermusik": {
+"from": "https://www.hdm.at/wp-content/uploads/2023/08/Favicon_Haus-der-Musik_Bildmarke_0-300x300.jpg",
+"src": "assets/logos/hausdermusik.jpg"
+},
+"hkapa": {
+"from": "https://www.hkapa.edu/img/favicon/apple-touch-icon.png",
+"src": "assets/logos/hkapa.png"
+},
+"hmt-leipzig": {
+"from": "https://www.hmt-leipzig.de/_assets/bd525b841850e2f617aadb6ea151c44c/Icons/favicon.ico",
+"src": "assets/logos/hmt-leipzig.ico"
+},
+"isiyogya": {
+"from": "https://www.isi.ac.id/wp-content/uploads/2024/12/LOGO-ISI-20-Cm.png",
+"src": "assets/logos/isiyogya.png"
+},
+"itcsra": {
+"from": "https://www.itcsra.org/public/frontend/images/favicon.png",
+"src": "assets/logos/itcsra.png"
+},
+"itma": {
+"from": "https://www.itma.ie/apple-touch-icon.png",
+"src": "assets/logos/itma.png"
+},
+"juilliard": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Juilliard_School_logo.svg/330px-Juilliard_School_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/juilliard.png"
+},
+"kalakshetra": {
+"from": "https://kalkbuckmedi21.s3.ap-south-1.amazonaws.com/2023/10/cropped-favicon.png",
+"src": "assets/logos/kalakshetra.png"
+},
+"kalamandalam": {
+"from": "https://kalamandalam.ac.in/wp-content/uploads/2024/12/kalamandalam-about-logo.png",
+"src": "assets/logos/kalamandalam.png"
+},
+"khairagarh": {
+"from": "https://www.iksv.ac.in/portal/sites/default/files/favicon.png",
+"src": "assets/logos/khairagarh.png"
+},
+"kmmc": {
+"from": "https://www.kmmc.in/kmmc/uploads/2019/04/cropped-KMMC-180x180.jpg",
+"src": "assets/logos/kmmc.jpg"
+},
+"liszt": {
+"from": "https://lfze.hu/favicon2.ico",
+"src": "assets/logos/liszt.ico"
+},
+"marley": {
+"from": "https://www.bobmarleymuseum.com/wp-content/uploads/sites/6802/2017/05/cropped-bob-marley-logo.png?w=180&h=180",
+"src": "assets/logos/marley.png"
+},
+"mdw": {
+"from": "https://www.mdw.ac.at/favicon.ico",
+"src": "assets/logos/mdw.ico"
+},
+"mim-brussels": {
+"from": "https://www.mim.be/sites/default/files/MIM_0.ico",
+"src": "assets/logos/mim-brussels.ico"
+},
+"mim-phoenix": {
+"from": "https://mim.org/wp-content/uploads/2025/07/favicon-300x300.png",
+"src": "assets/logos/mim-phoenix.png"
+},
+"mozarteum": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mozarteum_Logo_2023.svg/330px-Mozarteum_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/mozarteum.png"
+},
+"mozarthaus": {
+"from": "https://mozarteum.at/icons/icon-512x512.png?v=efeccdd8a67e891449c4090e48d7877b",
+"src": "assets/logos/mozarthaus.png"
+},
+"musicacademy": {
+"from": "https://musicacademymadras.in/wp-content/uploads/2025/09/cropped-download-180x180.jpeg",
+"src": "assets/logos/musicacademy.jpg"
+},
+"ncpa": {
+"from": "https://www.ncpamumbai.com/wp-content/uploads/2020/04/ncpa-favicon-black.jpg",
+"src": "assets/logos/ncpa.jpg"
+},
+"nfsa": {
+"from": "https://icons.duckduckgo.com/ip3/www.nfsa.gov.au.ico",
+"src": "assets/logos/nfsa.ico"
+},
+"ngataonga": {
+"from": "https://dhlz08bawgtqj.cloudfront.net/static/46dc39f7/images/apple-touch-icon.png",
+"src": "assets/logos/ngataonga.png"
+},
+"nypl-pa": {
+"from": "https://www.nypl.org/favicon.ico",
+"src": "assets/logos/nypl-pa.ico"
+},
+"ram": {
+"from": "https://www.ram.ac.uk/apple-touch-icon.png",
+"src": "assets/logos/ram.png"
+},
+"shcm": {
+"from": "https://www.shcmusic.edu.cn/_upload/tpl/00/21/33/template33/images/favicon.ico",
+"src": "assets/logos/shcm.ico"
+},
+"sibelius": {
+"from": "https://www.uniarts.fi/app/uploads/2023/01/8163e18f-cropped-dfe92296-10v-juhlafavicon-180x180.png",
+"src": "assets/logos/sibelius.png"
+},
+"spbcons": {
+"from": "https://www.conservatory.ru/themes/bootstrap_conservatory/images/favicons/apple-touch-icon.png",
+"src": "assets/logos/spbcons.png"
+},
+"sydcon": {
+"from": "https://www.sydney.edu.au/etc.clientlibs/corporate-commons/clientlibs/foundation/resources/corporate-frontend/assets/img/favicon/favicon-96x96.png",
+"src": "assets/logos/sydcon.png"
+},
+"villalobos": {
+"from": "https://museuvillalobos.org.br/wp-content/uploads/2024/03/cropped-VILA-LOBOS-180x180.webp",
+"src": "assets/logos/villalobos.webp"
+},
+"violino": {
+"from": "https://museodelviolino.org/app/uploads/2026/07/cropped-favicon-mdv-180x180.png?x24060",
+"src": "assets/logos/violino.png"
+},
+"vnam": {
+"from": "https://www.vnam.edu.vn/assets/img/apple-touch-icon.png?nocache=639300587557701261",
+"src": "assets/logos/vnam.png"
+}
+}
