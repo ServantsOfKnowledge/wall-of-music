@@ -40,7 +40,7 @@
 "src": "assets/logos/geidai.ico"
 },
 "gugak": {
-"from": "https://icons.duckduckgo.com/ip3/www.gugak.go.kr.ico",
+"from": "https://www.gugak.go.kr/favicon.ico",
 "src": "assets/logos/gugak.ico"
 },
 "hamamatsu": {
@@ -155,6 +155,10 @@
 "from": "https://www.uniarts.fi/app/uploads/2023/01/8163e18f-cropped-dfe92296-10v-juhlafavicon-180x180.png",
 "src": "assets/logos/sibelius.png"
 },
+"sna": {
+"from": "https://www.sangeetnatak.gov.in/public/favicon.jpeg",
+"src": "assets/logos/sna.jpg"
+},
 "spbcons": {
 "from": "https://www.conservatory.ru/themes/bootstrap_conservatory/images/favicons/apple-touch-icon.png",
 "src": "assets/logos/spbcons.png"
@@ -168,7 +172,7 @@
 "src": "assets/logos/villalobos.webp"
 },
 "violino": {
-"from": "https://museodelviolino.org/app/uploads/2026/07/cropped-favicon-mdv-180x180.png?x33617",
+"from": "https://museodelviolino.org/app/uploads/2026/07/cropped-favicon-mdv-180x180.png?x49685",
 "src": "assets/logos/violino.png"
 },
 "vnam": {
